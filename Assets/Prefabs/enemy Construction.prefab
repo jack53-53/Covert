@@ -55,6 +55,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 2247456670477867697, guid: 74266e12550b0a848af2e4e1d6454157, type: 3}
+    - {fileID: 8620674620321520700, guid: 74266e12550b0a848af2e4e1d6454157, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 3108772951940438868, guid: 74266e12550b0a848af2e4e1d6454157, type: 3}
       insertIndex: 0

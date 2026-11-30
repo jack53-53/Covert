@@ -1286,4 +1286,24 @@ public class playerscript : MonoBehaviour
     {
         TouchLook += delta;
     }
+
+    public void OnScrollUp(InputValue value)
+    {
+        float valor = value.Get<float>();
+        Debug.Log(valor);
+        if (valor > 0)
+        {
+            if(SelectedWeapon > 0)
+            {
+                SelectedWeapon--;
+            }
+        }
+        else if(valor < 0)
+        {
+            if (SelectedWeapon < 5)
+            {
+                SelectedWeapon++;
+            }
+        }
+    }
 }
