@@ -30,7 +30,7 @@ MonoBehaviour:
   Keys: 01000000
   Values:
   - {fileID: -150958153357484238}
-  m_EnableAdaptivePerformance: 0
+  m_EnableAdaptivePerformance: 1
   m_Version: 6000.3
 --- !u!114 &327609430934781404
 MonoBehaviour:
