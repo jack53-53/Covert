@@ -87,11 +87,11 @@ public class playerscript : MonoBehaviour
     public int granadaMAG;
     public int rocketMAG;
     public int doideraMAG;
-    private int _pistolMAG;
-    private int _rifleMAG;
-    private int _granadaMAG;
-    private int _rocketMAG;
-    private int _doideraMAG;
+    public int _pistolMAG;
+    public int _rifleMAG;
+    public int _granadaMAG;
+    public int _rocketMAG;
+    public int _doideraMAG;
     [Header("QUANTO DE MUNIÇÃO DE CADA ARMA O PLAYER CONSEGUE LEVAR")]
     public int pistolMAX;
     public int rifleMAX;
@@ -209,6 +209,7 @@ public class playerscript : MonoBehaviour
     public AudioClip HitMarkerSound;
     public AudioClip TakeDamageSound;
     public AudioSource SoundtrackSourse;
+    public bool IsGod;
     private Vector2 TouchLook;
 
 
@@ -219,15 +220,36 @@ public class playerscript : MonoBehaviour
         Color color = KillEffect.color;
         color.a = 0f;
         KillEffect.color = color;
-        _pistolMAG = pistolMAG;
-        _rifleMAG = rifleMAG;
-        _granadaMAG = granadaMAG;
-        _rocketMAG = rocketMAG;
-        _doideraMAG = doideraMAG;
+        if (IsGod)
+        {
+            _pistolMAG = pistolMAG;
+            _rifleMAG = rifleMAG;
+            _granadaMAG = granadaMAG;
+            _rocketMAG = rocketMAG;
+            _doideraMAG = doideraMAG;
+        }
+        else
+        {
+            _pistolMAG = GameManagerScript.instance.PistolMagLast;
+            _rifleMAG = GameManagerScript.instance.RifleMagLast;
+            _granadaMAG = GameManagerScript.instance.GranedaMagLast;
+            _rocketMAG = GameManagerScript.instance.RocketMagLast;
+            _doideraMAG = GameManagerScript.instance.DoideraMagLast;
+            _pistolMAX = GameManagerScript.instance.PistolMaxAmmoLast;
+            _rifleMAX = GameManagerScript.instance.RifleMaxAmmoLast;
+            _granadaMAX = GameManagerScript.instance.GranedaMaxAmmoLast;
+            _rocketMAX = GameManagerScript.instance.RocketMaxAmmoLast;
+            _doideraMAX = GameManagerScript.instance.DoideraMaxAmmoLast;
+        }
+
         _TempoPraVerSeOEfeitoQuebrou = TempoPraVerSeOEfeitoQuebrou;
+<<<<<<< Updated upstream
         SliderSens.value = GameManagerScript.instance.Sensitivity;
         SliderFX.value = GameManagerScript.instance.SoundFxVolume;
         SliderMusica.value = GameManagerScript.instance.SoundMusicVolume;
+=======
+
+>>>>>>> Stashed changes
         if (SceneManager.GetActiveScene() != SceneManager.GetSceneByName("Casa"))
         {
             SoundtrackSourse.clip = SoundtrackFight;
@@ -1168,7 +1190,7 @@ public class playerscript : MonoBehaviour
         CameraIsRecovering = false;
     }
 
-    IEnumerator Recoil(float X, float Duracao) //Mesma coisa dos outros mas diferente pra ter um recoil
+    IEnumerator Recoil(float X, float Duracao) //Mesma coisa dos outros mas diferente pra nao voltar
     {
         float timer = 0f;
 
