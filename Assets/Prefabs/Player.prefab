@@ -4028,7 +4028,7 @@ MonoBehaviour:
   SpeedBoost: 5000
   RB: {fileID: 5945511653847656092}
   PlayerCamera: {fileID: 6643956656536029309}
-  SelectedWeapon: 1
+  SelectedWeapon: 0
   palavrasDebug:
   - RUNNING KILLEVERYONE.ELF
   - SEARCHING FOR TARGETS
@@ -4081,6 +4081,11 @@ MonoBehaviour:
   granadaMAG: 1
   rocketMAG: 2
   doideraMAG: 20
+  _pistolMAG: 0
+  _rifleMAG: 0
+  _granadaMAG: 0
+  _rocketMAG: 0
+  _doideraMAG: 0
   pistolMAX: 200
   rifleMAX: 300
   granadaMAX: 20
@@ -4133,6 +4138,7 @@ MonoBehaviour:
   SliderFX: {fileID: 894601321102129560}
   SliderSens: {fileID: 866958821069858391}
   SliderMusica: {fileID: 6508996768483405380}
+  Lanterna: {fileID: 434304792010960882}
   iconesMobile:
   - {fileID: 860641366760328804}
   - {fileID: 5038126360358848211}
@@ -4185,6 +4191,7 @@ MonoBehaviour:
   HitMarkerSound: {fileID: 8300000, guid: 4211bf17b82d97d4882f318de59716c0, type: 3}
   TakeDamageSound: {fileID: 8300000, guid: 769589ab98638dd4485288dc2a1b3cff, type: 3}
   SoundtrackSourse: {fileID: 1486783608323403375}
+  IsGod: 0
 --- !u!54 &5945511653847656092
 Rigidbody:
   m_ObjectHideFlags: 0

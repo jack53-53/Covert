@@ -165,6 +165,7 @@ public class playerscript : MonoBehaviour
     public Slider SliderFX;
     public Slider SliderSens;
     public Slider SliderMusica;
+    public GameObject Lanterna;
 
     [Header("Mobile")]
     public GameObject[] iconesMobile;
@@ -243,13 +244,10 @@ public class playerscript : MonoBehaviour
         }
 
         _TempoPraVerSeOEfeitoQuebrou = TempoPraVerSeOEfeitoQuebrou;
-<<<<<<< Updated upstream
         SliderSens.value = GameManagerScript.instance.Sensitivity;
         SliderFX.value = GameManagerScript.instance.SoundFxVolume;
         SliderMusica.value = GameManagerScript.instance.SoundMusicVolume;
-=======
 
->>>>>>> Stashed changes
         if (SceneManager.GetActiveScene() != SceneManager.GetSceneByName("Casa"))
         {
             SoundtrackSourse.clip = SoundtrackFight;
@@ -315,10 +313,6 @@ public class playerscript : MonoBehaviour
                 Mira.color = Color.white;
             }
 
-        }
-        if (Keyboard.current != null)
-        {
-            canFire = !Keyboard.current.cKey.isPressed;
         }
         if (_TempoPraVerSeOEfeitoQuebrou < 0 && KillEffect.color.a > 0)
         {
@@ -473,11 +467,12 @@ public class playerscript : MonoBehaviour
         {
             if (!canFire)
             {
+                Time.timeScale = 0.5f;
                 int a = 0;
-                Color c;
-                c = KillEffect.color;
-                c.a = 0.5f;
-                KillEffect.color = c;
+                //Color c;
+                //c = KillEffect.color;
+                //c.a = 0.5f;
+                //KillEffect.color = c;
                 if (_palavrasDebugCL <= 0)
                 {
                     foreach (char character in writeToScreen)
@@ -632,7 +627,7 @@ public class playerscript : MonoBehaviour
         //Debug.Log("atirando?:" + Fired.ToString() );
 
 
-        if (Fired && !Reloading && canFire && !IsDeploying && !IsCivillian)
+        if (Fired && !Reloading && !IsDeploying && !IsCivillian)
         {
             switch (SelectedWeapon)
             {
@@ -1227,10 +1222,56 @@ public class playerscript : MonoBehaviour
 
         SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
 
-        SelectedWeapon = weapon;
-
-        deployTimer = GetDeployTime(weapon);
-        IsDeploying = deployTimer > 0f;
+        if (weapon == 0)
+        {
+            SelectedWeapon = weapon;
+            deployTimer = GetDeployTime(weapon);
+            IsDeploying = deployTimer > 0f;
+        }
+        else if (weapon == 1)
+        {
+            if (_pistolMAX > 0)
+            {
+                SelectedWeapon = weapon;
+                deployTimer = GetDeployTime(weapon);
+                IsDeploying = deployTimer > 0f;
+            }
+        }
+        else if (weapon == 2)
+        {
+            if (_rifleMAX > 0)
+            {
+                SelectedWeapon = weapon;
+                deployTimer = GetDeployTime(weapon);
+                IsDeploying = deployTimer > 0f;
+            }
+        }
+        else if(weapon == 3)
+        {
+            if(_granadaMAX > 0)
+            {
+                SelectedWeapon = weapon;
+                deployTimer = GetDeployTime(weapon);
+                IsDeploying = deployTimer > 0f;
+            }
+        }
+        else if(weapon == 4)
+        {
+            if(_rocketMAX > 0)
+            {
+                SelectedWeapon = weapon;
+                deployTimer = GetDeployTime(weapon);
+                IsDeploying = deployTimer > 0f;
+            }
+        }
+        else if(weapon == 5){
+            if(_doideraMAX > 0)
+            {
+                SelectedWeapon = weapon;
+                deployTimer = GetDeployTime(weapon);
+                IsDeploying = deployTimer > 0f;
+            }
+        }
     }
 
     public void OnWeapon0(InputValue e)
@@ -1271,10 +1312,13 @@ public class playerscript : MonoBehaviour
     //{
     //    Fired = e.isPressed; //NÃO TA VOLTANDO A SER FALSE
     //}
-    //public void OnCuest(InputValue e)
-    //{
-    //    canFire = e.isPressed;
-    //}
+    public void OnCuest(InputValue e)
+    {
+        if (e.isPressed)
+        {
+            canFire = !canFire;
+        }
+    }
 
     public void OnMove(InputValue e)
     {
@@ -1312,7 +1356,7 @@ public class playerscript : MonoBehaviour
     public void OnScrollUp(InputValue value)
     {
         float valor = value.Get<float>();
-        Debug.Log(valor);
+        //Debug.Log(valor);
         if (valor > 0)
         {
             if(SelectedWeapon > 0)
@@ -1326,6 +1370,13 @@ public class playerscript : MonoBehaviour
             {
                 SelectedWeapon++;
             }
+        }
+    }
+    public void OnLantern(InputValue e)
+    {
+        if (e.isPressed)
+        {
+            Lanterna.SetActive(!Lanterna.activeSelf);
         }
     }
 }

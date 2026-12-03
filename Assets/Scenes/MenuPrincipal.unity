@@ -5455,7 +5455,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 20, y: -39.300003}
+  m_AnchoredPosition: {x: 20, y: -39.30002}
   m_SizeDelta: {x: 5007.4, y: 2795.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &86983491
@@ -8944,6 +8944,17 @@ MonoBehaviour:
   SoundMusicVolume: 1
   Sensitivity: 0.5
   Cena: 
+  PistolMaxAmmoLast: 0
+  RifleMaxAmmoLast: 0
+  GranedaMaxAmmoLast: 0
+  RocketMaxAmmoLast: 0
+  DoideraMaxAmmoLast: 0
+  LastHP: 100
+  PistolMagLast: 0
+  RifleMagLast: 0
+  GranedaMagLast: 0
+  RocketMagLast: 0
+  DoideraMagLast: 0
 --- !u!4 &1173981757
 Transform:
   m_ObjectHideFlags: 0
@@ -10467,6 +10478,77 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1943639209}
   m_CullTransparentMesh: 1
+--- !u!1 &2032383841
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2032383844}
+  - component: {fileID: 2032383843}
+  - component: {fileID: 2032383842}
+  m_Layer: 0
+  m_Name: Global Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &2032383842
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2032383841}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 58.64, y: 46.9, z: 40.13}
+  m_Center: {x: -7.1233225, y: 0, z: 0}
+--- !u!114 &2032383843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2032383841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 0
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: a3668f0cf3243ee42a19d93afc86a79d, type: 2}
+--- !u!4 &2032383844
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2032383841}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5209837, y: 0.74394584, z: 4.379791}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2039954945
 GameObject:
   m_ObjectHideFlags: 0
@@ -11039,3 +11121,4 @@ SceneRoots:
   - {fileID: 84333895}
   - {fileID: 757395550}
   - {fileID: 691803289}
+  - {fileID: 2032383844}

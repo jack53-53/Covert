@@ -8,9 +8,7 @@ public class GameManagerScript : MonoBehaviour
     public float SoundFxVolume;
     public float SoundMusicVolume;
     public float Sensitivity;
-<<<<<<< Updated upstream
     public string Cena;
-=======
     public int PistolMaxAmmoLast;
     public int RifleMaxAmmoLast;
     public int GranedaMaxAmmoLast;
@@ -22,7 +20,7 @@ public class GameManagerScript : MonoBehaviour
     public int GranedaMagLast;
     public int RocketMagLast;
     public int DoideraMagLast;
->>>>>>> Stashed changes
+
     private void Awake()
     {
         if (instance != null && instance != this)
