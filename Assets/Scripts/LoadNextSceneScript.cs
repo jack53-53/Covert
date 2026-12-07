@@ -18,10 +18,11 @@ public class LoadNextSceneScript : MonoBehaviour
             GameManagerScript.instance.DoideraMaxAmmoLast = PS._doideraMAX;
             GameManagerScript.instance.LastHP = PS.HP;
             GameManagerScript.instance.PistolMagLast = PS._pistolMAG;
-            GameManagerScript.instance.LastHP = PS._rifleMAG;
-            GameManagerScript.instance.LastHP = PS._rocketMAG;
-            GameManagerScript.instance.LastHP = PS._granadaMAG;
-            GameManagerScript.instance.LastHP = PS._doideraMAG;
+            GameManagerScript.instance.RifleMagLast = PS._rifleMAG;
+            GameManagerScript.instance.RocketMagLast = PS._rocketMAG;
+            GameManagerScript.instance.GranedaMaxAmmoLast = PS._granadaMAG;
+            GameManagerScript.instance.DoideraMagLast = PS._doideraMAG;
+            GameManagerScript.instance.lastTorch = PS.Lanterna.activeSelf;
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
     }

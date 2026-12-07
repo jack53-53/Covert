@@ -249,6 +249,10 @@ PrefabInstance:
       value: enemy_idle
       objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: 2fd9d4311c6ab5c49931b22655ae915b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 2fd9d4311c6ab5c49931b22655ae915b, type: 3}
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: f45c01fc5f155d047b138f803c3e8436, type: 2}

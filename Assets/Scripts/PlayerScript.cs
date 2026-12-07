@@ -211,6 +211,8 @@ public class playerscript : MonoBehaviour
     public AudioClip TakeDamageSound;
     public AudioSource SoundtrackSourse;
     public bool IsGod;
+    public float TempoDrillAudio;
+    private float _tempodrillaudio;
     private Vector2 TouchLook;
 
 
@@ -241,6 +243,8 @@ public class playerscript : MonoBehaviour
             _granadaMAX = GameManagerScript.instance.GranedaMaxAmmoLast;
             _rocketMAX = GameManagerScript.instance.RocketMaxAmmoLast;
             _doideraMAX = GameManagerScript.instance.DoideraMaxAmmoLast;
+            HP = GameManagerScript.instance.LastHP;
+            Lanterna.SetActive(GameManagerScript.instance.lastTorch);
         }
 
         _TempoPraVerSeOEfeitoQuebrou = TempoPraVerSeOEfeitoQuebrou;
@@ -280,7 +284,7 @@ public class playerscript : MonoBehaviour
 
     void Update()
     {
-        _currentFPS = 1f / Time.deltaTime;
+        _currentFPS = 1f / Time.unscaledDeltaTime * 3.4f;
         UpdateFPS();
         if (HP > 100 && !lifeIsGoingDown)
         {
@@ -298,6 +302,11 @@ public class playerscript : MonoBehaviour
             }
         }
 
+        if(_tempodrillaudio > 0)
+        {
+            //SoundFxManager.instance.PlaySoundClip(DrillShoot, this.transform, GameManagerScript.instance.SoundFxVolume ,2f, 2f); //ISSO SO SPAMMA O AUDIO
+        }
+        _tempodrillaudio -= Time.deltaTime;
 
         RaycastHit hitou;
         if (Physics.Raycast(PlayerCamera.transform.position, PlayerCamera.transform.TransformDirection(Vector3.forward), out hitou, Mathf.Infinity))
@@ -321,7 +330,6 @@ public class playerscript : MonoBehaviour
             KillEffect.color = c;
         }
         _TempoPraVerSeOEfeitoQuebrou -= Time.deltaTime;
-
 
         //esse codigo ta fazendo alguma macumba pro player nao conseguir olhar pra cima quando estiver parado
         Vector3 horizontalVelocity = RB.linearVelocity;
@@ -371,22 +379,22 @@ public class playerscript : MonoBehaviour
             hasPlayedSkull = false;
         }
 
-        if(HP <= 0)
+        if(HP <= 0 && !IsGod)
         {
             GameManagerScript.instance.Cena = SceneManager.GetActiveScene().name;
             SceneManager.LoadScene("Morte");
         }
 
-        float targetRoll = -Dire.x * 7f;
+        float targetRoll = -Dire.x * 5f;
 
         //coisos da camera
         if (Dire.x > 0)
         {
-            targetRoll = -7f;
+            targetRoll = -5f;
         }
         else if (Dire.x < 0)
         {
-            targetRoll = 7f;
+            targetRoll = 5f;
         }
         // else if(Dire.x == 0) //scrap nisso
         // {
@@ -638,6 +646,7 @@ public class playerscript : MonoBehaviour
                         atirar(meleeDMG, 0);
                         SoundFxManager.instance.PlaySoundClip(DrillShoot, this.transform, GameManagerScript.instance.SoundFxVolume, 1, 2);
                         _tiroCL = meleeCL;
+                        _tempodrillaudio = TempoDrillAudio;
                     }
                     break;
                 case 1:
@@ -749,6 +758,7 @@ public class playerscript : MonoBehaviour
     //}
     private void atirar(int DMG, int TipoArma)
     {
+        _tiroCL = 0;
         StartCoroutine(Recoil(5f, 0.01f));
         //AQUI
         RaycastHit hit;
@@ -944,7 +954,7 @@ public class playerscript : MonoBehaviour
                 if (_rocketMAG < rocketMAG)
                 {
                     yield return new WaitForSeconds(rocketReload);
-                    if (_rocketMAX > 0)
+                    if (_rocketMAX > 0 )
                     {
                         int amountToReload = Mathf.Min(rocketMAG - _rocketMAG, _rocketMAX);
                         _rocketMAG += amountToReload;
@@ -1230,7 +1240,7 @@ public class playerscript : MonoBehaviour
         }
         else if (weapon == 1)
         {
-            if (_pistolMAX > 0)
+            if (_pistolMAX > 0 || _pistolMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1239,7 +1249,7 @@ public class playerscript : MonoBehaviour
         }
         else if (weapon == 2)
         {
-            if (_rifleMAX > 0)
+            if (_rifleMAX > 0 || _rifleMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1248,7 +1258,7 @@ public class playerscript : MonoBehaviour
         }
         else if(weapon == 3)
         {
-            if(_granadaMAX > 0)
+            if(_granadaMAX > 0 || _granadaMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1257,7 +1267,7 @@ public class playerscript : MonoBehaviour
         }
         else if(weapon == 4)
         {
-            if(_rocketMAX > 0)
+            if(_rocketMAX > 0 || _rocketMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1265,7 +1275,7 @@ public class playerscript : MonoBehaviour
             }
         }
         else if(weapon == 5){
-            if(_doideraMAX > 0)
+            if(_doideraMAX > 0 || _doideraMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1314,7 +1324,7 @@ public class playerscript : MonoBehaviour
     //}
     public void OnCuest(InputValue e)
     {
-        if (e.isPressed)
+        if (e.isPressed && !IsCivillian)
         {
             canFire = !canFire;
         }
@@ -1353,22 +1363,44 @@ public class playerscript : MonoBehaviour
         TouchLook += delta;
     }
 
+    bool HasAmmo(int weapon)
+    {
+        switch (weapon)
+        {
+            case 0: return true;
+            case 1: return _pistolMAG > 0 || _pistolMAX > 0;
+            case 2: return _rifleMAG > 0 || _rifleMAX > 0;
+            case 3: return _granadaMAG > 0 || _granadaMAX > 0;
+            case 4: return _rocketMAG > 0 || _rocketMAX > 0;
+            case 5: return _doideraMAG > 0 || _doideraMAX > 0;
+        }
+
+        return false;
+    }
+
     public void OnScrollUp(InputValue value)
     {
         float valor = value.Get<float>();
-        //Debug.Log(valor);
-        if (valor > 0)
+
+        if (valor == 0) return;
+
+        int direction = valor > 0 ? -1 : 1;
+
+        int weapon = SelectedWeapon;
+
+        for (int i = 0; i < 6; i++)
         {
-            if(SelectedWeapon > 0)
+            weapon += direction;
+
+            if (weapon > 5)
+                weapon = 0;
+            else if (weapon < 0)
+                weapon = 5;
+
+            if (HasAmmo(weapon))
             {
-                SelectedWeapon--;
-            }
-        }
-        else if(valor < 0)
-        {
-            if (SelectedWeapon < 5)
-            {
-                SelectedWeapon++;
+                SelectedWeapon = weapon;
+                break;
             }
         }
     }

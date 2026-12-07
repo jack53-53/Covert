@@ -5,6 +5,8 @@ using UnityEngine.SceneManagement;
 
 public class MenuManager : MonoBehaviour
 {
+    public float EPWarningTime;
+    public GameObject[] stuffToDisableAfterEp;
     public bool Start;
     public bool Covert;
     public AudioClip CovertEasterEgg;
@@ -24,6 +26,18 @@ public class MenuManager : MonoBehaviour
 
     void Update()
     {
+        //EPWarningTime -= Time.deltaTime;
+        //if(EPWarningTime < 0)
+        //{
+        //    int i = 0;
+        //    while (i < stuffToDisableAfterEp.Length)
+        //    {
+        //        stuffToDisableAfterEp[i].gameObject.SetActive(false);
+        //        i++;
+        //    }
+        //    i = 0;
+        //}
+
         if (Start)
         {
             SceneManager.LoadScene(1);
