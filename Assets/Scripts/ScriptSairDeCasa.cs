@@ -16,7 +16,10 @@ public class ScriptSairDeCasa : MonoBehaviour
                 {
                     Texto.text = "LOADING...";
                 }
-                SceneManager.LoadScene("Level1Torre");
+                GameManagerScript.instance.LastScene = SceneManager.GetActiveScene().buildIndex;
+                Debug.Log(GameManagerScript.instance.LastScene);
+                SceneManager.LoadScene("EasterEgg");
+                //SceneManager.LoadScene("Level1Torre");
             }
         }
     }

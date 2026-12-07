@@ -21,6 +21,7 @@ public class GameManagerScript : MonoBehaviour
     public int RocketMagLast;
     public int DoideraMagLast;
     public bool lastTorch;
+    public int LastScene;
 
     private void Awake()
     {

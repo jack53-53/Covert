@@ -1077,21 +1077,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManagerScript
   SoundVolume: 0
-  SoundFxVolume: 0
+  SoundFxVolume: 1
   SoundMusicVolume: 0
-  Sensitivity: 0
+  Sensitivity: 1
   Cena: 
-  PistolMaxAmmoLast: 0
-  RifleMaxAmmoLast: 0
-  GranedaMaxAmmoLast: 0
-  RocketMaxAmmoLast: 0
-  DoideraMaxAmmoLast: 0
+  PistolMaxAmmoLast: 224
+  RifleMaxAmmoLast: 199
+  GranedaMaxAmmoLast: 225
+  RocketMaxAmmoLast: 226
+  DoideraMaxAmmoLast: 205
   LastHP: 100
-  PistolMagLast: 0
-  RifleMagLast: 0
-  GranedaMagLast: 0
-  RocketMagLast: 0
-  DoideraMagLast: 0
+  PistolMagLast: 353
+  RifleMagLast: 213
+  GranedaMagLast: 245
+  RocketMagLast: 208
+  DoideraMagLast: 180
+  lastTorch: 0
+  LastScene: 0
 --- !u!4 &488530910
 Transform:
   m_ObjectHideFlags: 0
@@ -1250,6 +1252,71 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 65adb720b75ac8e4aa9aeed95467d536, type: 3}
+--- !u!1001 &665464519
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.4991226
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000022558378
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.8767076
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_Name
+      value: enemy_walk_test(1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: e8e1b7eb6ec7aed45b55bef2547af2cd, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 003f168288cb73d40bc44d870de08479, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 003f168288cb73d40bc44d870de08479, type: 3}
 --- !u!1 &694335691
 GameObject:
   m_ObjectHideFlags: 0
@@ -4553,6 +4620,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5997525931046463716, guid: 39c1a518b57ee4248aad80448a7bcff3, type: 3}
+      propertyPath: IsGod
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5997525931046463716, guid: 39c1a518b57ee4248aad80448a7bcff3, type: 3}
       propertyPath: bobSpeed
       value: 2
       objectReference: {fileID: 0}
@@ -5334,3 +5405,4 @@ SceneRoots:
   - {fileID: 2125432544}
   - {fileID: 1808442442}
   - {fileID: 73143490}
+  - {fileID: 665464519}

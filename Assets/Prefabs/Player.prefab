@@ -4064,7 +4064,7 @@ MonoBehaviour:
   overHealTime: 0.5
   granadaPrefab: {fileID: 200778508470604841, guid: 1d77622274b77814b8ad90cfef0a67aa, type: 3}
   RocketPrefab: {fileID: 8427074730283014014, guid: f89fd541ea391544da42af38403e4de8, type: 3}
-  meleeCL: 0.01
+  meleeCL: 0.1
   pistolaCL: 0.3
   rifleCL: 0.1
   grandaCL: 1
@@ -4174,20 +4174,21 @@ MonoBehaviour:
   PistolReloadSound: {fileID: 8300000, guid: c6cd0445db72b1d428ba0f6710ecd714, type: 3}
   PistolEmptySound: {fileID: 8300000, guid: 112c8d9a7eeb67e47935df7b1735bc95, type: 3}
   RifleReadySound: {fileID: 8300000, guid: 766311fe9c8ff214eada4cdf2283408c, type: 3}
-  RifleShootSound: {fileID: 8300000, guid: 4d3c10662ebe88444be89193b6f82193, type: 3}
+  RifleShootSound: {fileID: 8300000, guid: 0c2d02a113117e64787f727e25feb509, type: 3}
   RifleReloadSound: {fileID: 8300000, guid: 0137d2a6c652db04592a512bbe639970, type: 3}
   RifleEmptySound: {fileID: 8300000, guid: 112c8d9a7eeb67e47935df7b1735bc95, type: 3}
-  GranadaThrowSound: {fileID: 8300000, guid: 3be644aa71648554f888168ae4bbe809, type: 3}
-  GranadaReadySound: {fileID: 0}
-  RocketShoot: {fileID: 8300000, guid: 8c10fb71644bbc245960b8ea9249758d, type: 3}
+  GranadaThrowSound: {fileID: 8300000, guid: 6e2e412ee01765d4698a95790b0edacf, type: 3}
+  GranadaReadySound: {fileID: 8300000, guid: 0bb6896c6fba1834193953cde979aa8d, type: 3}
+  RocketShoot: {fileID: 8300000, guid: d98462828fbba2c49bee5c05bdaa20f2, type: 3}
   RocketReloadSound: {fileID: 0}
   RocketEmptySound: {fileID: 0}
   DrillReadySound: {fileID: 8300000, guid: 766311fe9c8ff214eada4cdf2283408c, type: 3}
-  DrillShoot: {fileID: 8300000, guid: 3be644aa71648554f888168ae4bbe809, type: 3}
+  DrillShoot: {fileID: 8300000, guid: 913bfceac99f13a4c805b44c41d15fea, type: 3}
   DoideraReady: {fileID: 8300000, guid: 766311fe9c8ff214eada4cdf2283408c, type: 3}
   DoideraShoot: {fileID: 0}
   SoundtrackFight: {fileID: 8300000, guid: 03dd7259a7bba5041bbab683fde8e9be, type: 3}
   SoundTrackHouse: {fileID: 8300000, guid: 75b3eac6bab890b458f9f531c45ddc26, type: 3}
+  SoundtrackFight2: {fileID: 8300000, guid: b7ad68037b96e094996a9555443d820d, type: 3}
   HitMarkerSound: {fileID: 8300000, guid: 4211bf17b82d97d4882f318de59716c0, type: 3}
   TakeDamageSound: {fileID: 8300000, guid: 769589ab98638dd4485288dc2a1b3cff, type: 3}
   SoundtrackSourse: {fileID: 1486783608323403375}

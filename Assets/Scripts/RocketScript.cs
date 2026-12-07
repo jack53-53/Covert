@@ -36,7 +36,7 @@ public class RocketScript : MonoBehaviour
     public void DestroirEEfeito()
     {
         Instantiate(ExplosionPrefab, transform.position, Quaternion.identity);
-        SoundFxManager.instance.PlaySoundClip(ExplosionSound, this.transform, GameManagerScript.instance.SoundFxVolume, -1, 2);
+        SoundFxManager.instance.PlaySoundClip(ExplosionSound, this.transform, GameManagerScript.instance.SoundFxVolume * 0.4f, 1f, 2f);
         Destroy(this.gameObject);
     }
 

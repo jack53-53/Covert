@@ -53,6 +53,7 @@ public class playerscript : MonoBehaviour
     public int linhasDePalavrasNaTelaDurantePoder;
 
     private float cameraPitch;
+    private float damagePitchOffset;
     [Tooltip("quem o jogador CONSEGUE dar dano")]
     public LayerMask layerMask;
 
@@ -207,6 +208,7 @@ public class playerscript : MonoBehaviour
     public AudioClip DoideraShoot;
     public AudioClip SoundtrackFight;
     public AudioClip SoundTrackHouse;
+    public AudioClip SoundtrackFight2;
     public AudioClip HitMarkerSound;
     public AudioClip TakeDamageSound;
     public AudioSource SoundtrackSourse;
@@ -252,9 +254,13 @@ public class playerscript : MonoBehaviour
         SliderFX.value = GameManagerScript.instance.SoundFxVolume;
         SliderMusica.value = GameManagerScript.instance.SoundMusicVolume;
 
-        if (SceneManager.GetActiveScene() != SceneManager.GetSceneByName("Casa"))
+        if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Level1Torre"))
         {
             SoundtrackSourse.clip = SoundtrackFight;
+        }
+        else if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Level2Torre"))
+        {
+            SoundtrackSourse.clip = SoundtrackFight2;
         }
         else
         {
@@ -302,7 +308,7 @@ public class playerscript : MonoBehaviour
             }
         }
 
-        if(_tempodrillaudio > 0)
+        if (_tempodrillaudio > 0)
         {
             //SoundFxManager.instance.PlaySoundClip(DrillShoot, this.transform, GameManagerScript.instance.SoundFxVolume ,2f, 2f); //ISSO SO SPAMMA O AUDIO
         }
@@ -359,7 +365,6 @@ public class playerscript : MonoBehaviour
         }
         else
         {
-            // Don't accumulate distance while airborne
             DistanceTravelled = 0f;
         }
 
@@ -379,7 +384,7 @@ public class playerscript : MonoBehaviour
             hasPlayedSkull = false;
         }
 
-        if(HP <= 0 && !IsGod)
+        if (HP <= 0 && !IsGod)
         {
             GameManagerScript.instance.Cena = SceneManager.GetActiveScene().name;
             SceneManager.LoadScene("Morte");
@@ -433,7 +438,7 @@ public class playerscript : MonoBehaviour
         else
         {
             UnityEngine.Cursor.lockState = CursorLockMode.Locked;
-            PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch, 0f, cameraRoll);
+            //PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch, 0f, cameraRoll);
             exitTXT.gameObject.SetActive(false);
             foreach (Transform child in SliderSens.transform)
             {
@@ -466,6 +471,11 @@ public class playerscript : MonoBehaviour
         {
             t = Time.deltaTime * 1;
             cameraRoll = Mathf.Lerp(cameraRoll, targetRoll, t * 8f);
+            PlayerCamera.transform.localRotation = Quaternion.Euler(
+    cameraPitch + damagePitchOffset,
+    0f,
+    cameraRoll
+);
         }
         else
         {
@@ -716,7 +726,7 @@ public class playerscript : MonoBehaviour
                         if (_rocketMAG > 0)
                         {
                             Instantiate(RocketPrefab, placeToSpawnStuff.position, PlayerCamera.transform.rotation);
-                            SoundFxManager.instance.PlaySoundClip(RocketShoot, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
+                            SoundFxManager.instance.PlaySoundClip(RocketShoot, this.transform, GameManagerScript.instance.SoundFxVolume * 0.4f, 1f, 2f);
                             _tiroCL = rocketCL;
                             _rocketMAG--;
                         }
@@ -727,24 +737,24 @@ public class playerscript : MonoBehaviour
                         }
                     }
                     break;
-                case 5:
-                    if (_tiroCL <= 0)
-                    {
-                        if (_doideraMAG > 0)
-                        {
-                            atirar(doideraDMG, 5);
-                            SoundFxManager.instance.PlaySoundClip(DoideraShoot, this.transform, GameManagerScript.instance.SoundFxVolume, 1, 2);
-                            _tiroCL = doideraCL;
-                            _doideraMAG--;
+                //case 5:
+                    //if (_tiroCL <= 0)
+                    //{
+                    //    if (_doideraMAG > 0)
+                    //    {
+                    //        //atirar(doideraDMG, 5);
+                    //        //SoundFxManager.instance.PlaySoundClip(DoideraShoot, this.transform, GameManagerScript.instance.SoundFxVolume, 1, 2);
+                    //        _tiroCL = doideraCL;
+                    //        _doideraMAG--;
 
-                        }
-                        else
-                        {
-                            EfeitoNoAmmo();
-                            TryReload();
-                        }
-                    }
-                    break;
+                    //    }
+                    //    else
+                    //    {
+                    //        EfeitoNoAmmo();
+                    //        TryReload();
+                    //    }
+                    //}
+                    //break;
             }
         }
     }
@@ -759,7 +769,7 @@ public class playerscript : MonoBehaviour
     private void atirar(int DMG, int TipoArma)
     {
         _tiroCL = 0;
-        StartCoroutine(Recoil(5f, 0.01f));
+        StartCoroutine(Recoil(2f, 0.1f));
         //AQUI
         RaycastHit hit;
         if (Physics.Raycast(PlayerCamera.transform.position, PlayerCamera.transform.TransformDirection(Vector3.forward), out hit, Mathf.Infinity) && TipoArma != 0) //acertando o player, eu acho
@@ -800,6 +810,7 @@ public class playerscript : MonoBehaviour
             }
             else if (hit.collider.TryGetComponent<Rigidbody>(out Rigidbody rb))
             {
+                //if(rb.)
                 rb.angularVelocity += PlayerCamera.transform.forward * 40f;
             }
             if (hit.collider.TryGetComponent<barrelScript>(out barrelScript Barril))
@@ -818,7 +829,7 @@ public class playerscript : MonoBehaviour
             {
                 GameObject BloodSplatter = Instantiate(BloodSplatterEffect, hit.point + hit.normal * 0.001f, Quaternion.LookRotation(-hit.normal));
                 Destroy(BloodSplatter, 0.3f);
-                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume, 0f, 1f);
+                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 1f);
             }
             //Debug.Log("acertei um gameobject");
             if (hit.collider.TryGetComponent<EnemyScript>(out EnemyScript enemy))
@@ -954,7 +965,7 @@ public class playerscript : MonoBehaviour
                 if (_rocketMAG < rocketMAG)
                 {
                     yield return new WaitForSeconds(rocketReload);
-                    if (_rocketMAX > 0 )
+                    if (_rocketMAX > 0)
                     {
                         int amountToReload = Mathf.Min(rocketMAG - _rocketMAG, _rocketMAX);
                         _rocketMAG += amountToReload;
@@ -991,7 +1002,7 @@ public class playerscript : MonoBehaviour
 
     private void UpdateFPS()
     {
-        _fpsText.text = "Curr FPS: " + Mathf.RoundToInt(_currentFPS);
+        _fpsText.text = "FPS: " + Mathf.RoundToInt(_currentFPS);
     }
     public IEnumerator KillScreenEffect(RawImage r, float Mult, Color Cor)
     {
@@ -1094,32 +1105,22 @@ public class playerscript : MonoBehaviour
 
     IEnumerator DamageCamera(float AmmountDown, float AmmountUp)
     {
-        float targetRoll = UnityEngine.Random.Range(cameraPitch - AmmountDown, cameraPitch - AmmountUp);
-        float duration = 0.01f;
+        damagePitchOffset = Random.Range(-AmmountUp, -AmmountDown);
+
+        float startingOffset = damagePitchOffset;
+        float duration = 0.15f;
         float timer = 0f;
-        float _cameraPitch = cameraPitch;
 
-
-        float startingRoll = cameraPitch;
-
-        if (!CameraIsRecovering)
+        while (timer < duration)
         {
-            while (timer < duration)
-            {
-                timer += Time.deltaTime;
+            timer += Time.deltaTime;
 
-                cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / duration);
+            damagePitchOffset = Mathf.Lerp(startingOffset, 0f, timer / duration);
 
-                yield return null;
-            }
-
-            cameraPitch = targetRoll;
-            StartCoroutine(CameraRecover(_cameraPitch));
-        }
-        else
-        {
             yield return null;
         }
+
+        damagePitchOffset = 0f;
     }
 
     void ApplyFriction()
@@ -1181,11 +1182,20 @@ public class playerscript : MonoBehaviour
 
         float startingRoll = cameraPitch;
         CameraIsRecovering = true;
+        Vector2 lookInput = Vector2.zero;
+        if (SystemInfo.deviceType == DeviceType.Handheld)
+        {
+            lookInput = Look * Time.deltaTime + TouchLook;
+        }
+        else if (Mouse.current != null)
+        {
+            lookInput = Mouse.current.delta.ReadValue();
+        }
         while (timer < duration)
         {
             timer += Time.deltaTime;
 
-            cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / duration);
+            cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / duration) - lookInput.y * GameManagerScript.instance.Sensitivity;
 
             yield return null;
         }
@@ -1204,8 +1214,17 @@ public class playerscript : MonoBehaviour
         while (timer < Duracao)
         {
             timer += Time.deltaTime;
-
-            cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / Duracao);
+            Vector2 lookInput = Vector2.zero;
+            if (SystemInfo.deviceType == DeviceType.Handheld)
+            {
+                lookInput = Look * Time.deltaTime + TouchLook;
+            }
+            else if (Mouse.current != null)
+            {
+                lookInput = Mouse.current.delta.ReadValue();
+            }
+            cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / Duracao) - lookInput.y * GameManagerScript.instance.Sensitivity;
+            cameraPitch = Mathf.Clamp(cameraPitch, -90f, 90f);
 
             yield return null;
         }
@@ -1256,26 +1275,27 @@ public class playerscript : MonoBehaviour
                 IsDeploying = deployTimer > 0f;
             }
         }
-        else if(weapon == 3)
+        else if (weapon == 3)
         {
-            if(_granadaMAX > 0 || _granadaMAG > 0)
+            if (_granadaMAX > 0 || _granadaMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;
             }
         }
-        else if(weapon == 4)
+        else if (weapon == 4)
         {
-            if(_rocketMAX > 0 || _rocketMAG > 0)
+            if (_rocketMAX > 0 || _rocketMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;
             }
         }
-        else if(weapon == 5){
-            if(_doideraMAX > 0 || _doideraMAG > 0)
+        else if (weapon == 5)
+        {
+            if (_doideraMAX > 0 || _doideraMAG > 0)
             {
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
@@ -1343,7 +1363,6 @@ public class playerscript : MonoBehaviour
     {
         Interagiu = e.isPressed;
     }
-
     public void OnJump(InputValue e)
     {
         Pulou = e.isPressed;
@@ -1367,12 +1386,18 @@ public class playerscript : MonoBehaviour
     {
         switch (weapon)
         {
-            case 0: return true;
-            case 1: return _pistolMAG > 0 || _pistolMAX > 0;
-            case 2: return _rifleMAG > 0 || _rifleMAX > 0;
-            case 3: return _granadaMAG > 0 || _granadaMAX > 0;
-            case 4: return _rocketMAG > 0 || _rocketMAX > 0;
-            case 5: return _doideraMAG > 0 || _doideraMAX > 0;
+            case 0:
+                return true;
+            case 1:
+                return _pistolMAG > 0 || _pistolMAX > 0;
+            case 2:
+                return _rifleMAG > 0 || _rifleMAX > 0;
+            case 3:
+                return _granadaMAG > 0 || _granadaMAX > 0;
+            case 4:
+                return _rocketMAG > 0 || _rocketMAX > 0;
+            case 5:
+                return _doideraMAG > 0 || _doideraMAX > 0;
         }
 
         return false;
@@ -1382,9 +1407,21 @@ public class playerscript : MonoBehaviour
     {
         float valor = value.Get<float>();
 
-        if (valor == 0) return;
+        if (valor == 0)
+        {
+            return;
+        }
 
-        int direction = valor > 0 ? -1 : 1;
+        int direction;
+
+        if (valor > 0)
+        {
+            direction = -1;
+        }
+        else
+        {
+            direction = 1;
+        }
 
         int weapon = SelectedWeapon;
 
@@ -1393,9 +1430,13 @@ public class playerscript : MonoBehaviour
             weapon += direction;
 
             if (weapon > 5)
+            {
                 weapon = 0;
+            }
             else if (weapon < 0)
+            {
                 weapon = 5;
+            }
 
             if (HasAmmo(weapon))
             {

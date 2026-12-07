@@ -8,8 +8,8 @@ OcclusionCullingSettings:
     smallestOccluder: 5
     smallestHole: 0.25
     backfaceThreshold: 5
-  m_SceneGUID: d8b3e6412daf34c4ab3c4b9b66db7a5e
-  m_OcclusionCullingData: {fileID: 36300000, guid: 0b7850c6da92759459b92730bd43a9ae, type: 2}
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
@@ -1365,6 +1365,19 @@ MonoBehaviour:
   SoundMusicVolume: 0
   Sensitivity: 0
   Cena: 
+  PistolMaxAmmoLast: 0
+  RifleMaxAmmoLast: 0
+  GranedaMaxAmmoLast: 0
+  RocketMaxAmmoLast: 0
+  DoideraMaxAmmoLast: 0
+  LastHP: 100
+  PistolMagLast: 0
+  RifleMagLast: 0
+  GranedaMagLast: 0
+  RocketMagLast: 0
+  DoideraMagLast: 0
+  lastTorch: 0
+  LastScene: 0
 --- !u!4 &339937736
 Transform:
   m_ObjectHideFlags: 0
