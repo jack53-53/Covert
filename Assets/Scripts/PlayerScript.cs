@@ -235,6 +235,7 @@ public class playerscript : MonoBehaviour
         }
         else
         {
+            //SPAGGUETI!!
             _pistolMAG = GameManagerScript.instance.PistolMagLast;
             _rifleMAG = GameManagerScript.instance.RifleMagLast;
             _granadaMAG = GameManagerScript.instance.GranedaMagLast;
@@ -471,11 +472,7 @@ public class playerscript : MonoBehaviour
         {
             t = Time.deltaTime * 1;
             cameraRoll = Mathf.Lerp(cameraRoll, targetRoll, t * 8f);
-            PlayerCamera.transform.localRotation = Quaternion.Euler(
-    cameraPitch + damagePitchOffset,
-    0f,
-    cameraRoll
-);
+            PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch + damagePitchOffset, 0f, cameraRoll);
         }
         else
         {
@@ -726,7 +723,7 @@ public class playerscript : MonoBehaviour
                         if (_rocketMAG > 0)
                         {
                             Instantiate(RocketPrefab, placeToSpawnStuff.position, PlayerCamera.transform.rotation);
-                            SoundFxManager.instance.PlaySoundClip(RocketShoot, this.transform, GameManagerScript.instance.SoundFxVolume * 0.4f, 1f, 2f);
+                            SoundFxManager.instance.PlaySoundClip(RocketShoot, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
                             _tiroCL = rocketCL;
                             _rocketMAG--;
                         }
@@ -798,7 +795,7 @@ public class playerscript : MonoBehaviour
             {
                 GameObject BloodSplatter = Instantiate(BloodSplatterEffect, hit.point + hit.normal * 0.001f, Quaternion.LookRotation(-hit.normal));
                 Destroy(BloodSplatter, 0.3f);
-                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume, 0f, 1f);
+                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume * 0.5f, 1f, 2f);
             }
             //Debug.Log("acertei um gameobject");
             if (hit.collider.TryGetComponent<EnemyScript>(out EnemyScript enemy))
@@ -829,7 +826,7 @@ public class playerscript : MonoBehaviour
             {
                 GameObject BloodSplatter = Instantiate(BloodSplatterEffect, hit.point + hit.normal * 0.001f, Quaternion.LookRotation(-hit.normal));
                 Destroy(BloodSplatter, 0.3f);
-                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 1f);
+                SoundFxManager.instance.PlaySoundClip(HitMarkerSound, this.transform, GameManagerScript.instance.SoundFxVolume * 0.5f, 1f, 2f);
             }
             //Debug.Log("acertei um gameobject");
             if (hit.collider.TryGetComponent<EnemyScript>(out EnemyScript enemy))
@@ -1248,9 +1245,6 @@ public class playerscript : MonoBehaviour
     {
         if (SelectedWeapon == weapon)
             return;
-
-        SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
-
         if (weapon == 0)
         {
             SelectedWeapon = weapon;
@@ -1261,6 +1255,7 @@ public class playerscript : MonoBehaviour
         {
             if (_pistolMAX > 0 || _pistolMAG > 0)
             {
+                SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;
@@ -1270,6 +1265,7 @@ public class playerscript : MonoBehaviour
         {
             if (_rifleMAX > 0 || _rifleMAG > 0)
             {
+                SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;
@@ -1279,6 +1275,7 @@ public class playerscript : MonoBehaviour
         {
             if (_granadaMAX > 0 || _granadaMAG > 0)
             {
+                SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;
@@ -1288,6 +1285,7 @@ public class playerscript : MonoBehaviour
         {
             if (_rocketMAX > 0 || _rocketMAG > 0)
             {
+                SoundFxManager.instance.PlaySoundClip(RifleReadySound, this.transform, GameManagerScript.instance.SoundFxVolume, 1f, 2f);
                 SelectedWeapon = weapon;
                 deployTimer = GetDeployTime(weapon);
                 IsDeploying = deployTimer > 0f;

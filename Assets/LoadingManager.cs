@@ -6,9 +6,11 @@ public class LoadingManager : MonoBehaviour
 {
     public string SceneToLoad;
     public float MinimumLoadingTime = 3f;
+    public AudioClip Muzak;
 
     void Start()
     {
+        SoundFxManager.instance.PlaySoundClip(Muzak, this.transform, GameManagerScript.instance.SoundMusicVolume, 1f, 1f);
         string scenePath = SceneUtility.GetScenePathByBuildIndex(GameManagerScript.instance.LastScene + 1);
         SceneToLoad = System.IO.Path.GetFileNameWithoutExtension(scenePath); //a unity nao deixa as cenas dentro da memoria quando elas nao tao carregadas entao vou puxar dos assets
         StartCoroutine(LoadScene());

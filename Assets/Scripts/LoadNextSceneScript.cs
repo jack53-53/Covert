@@ -20,7 +20,7 @@ public class LoadNextSceneScript : MonoBehaviour
             GameManagerScript.instance.PistolMagLast = PS._pistolMAG;
             GameManagerScript.instance.RifleMagLast = PS._rifleMAG;
             GameManagerScript.instance.RocketMagLast = PS._rocketMAG;
-            GameManagerScript.instance.GranedaMaxAmmoLast = PS._granadaMAG;
+            GameManagerScript.instance.GranedaMagLast = PS._granadaMAG;
             GameManagerScript.instance.DoideraMagLast = PS._doideraMAG;
             GameManagerScript.instance.lastTorch = PS.Lanterna.activeSelf;
             GameManagerScript.instance.LastScene = SceneManager.GetActiveScene().buildIndex;
