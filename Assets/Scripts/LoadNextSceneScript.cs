@@ -7,8 +7,10 @@ public class LoadNextSceneScript : MonoBehaviour
     public TextMeshProUGUI Texto;
     private void OnTriggerEnter(Collider other)
     {
+        Debug.Log("BATI");
         if (other.gameObject.CompareTag("Player"))
         {
+            //Texto = other.gameObject.GetComponent<TextMeshProUGUI>();
             Texto.text = "LOADING...";
             playerscript PS = other.gameObject.GetComponent<playerscript>();
             GameManagerScript.instance.PistolMaxAmmoLast = PS._pistolMAX;

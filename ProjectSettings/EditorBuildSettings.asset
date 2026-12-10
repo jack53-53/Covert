@@ -21,6 +21,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Level2Torre.unity
     guid: de964bf16d599bd4883739c186df4609
   - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: 95b153a5daac4c94db2d5228d10c62a5
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: 53d43c4834075c24baaf75c1befecc3a
+  - enabled: 1
     path: Assets/Scenes/Morte.unity
     guid: 7a50c233ced3e0a45a1ecc0ab9a1399b
   - enabled: 1

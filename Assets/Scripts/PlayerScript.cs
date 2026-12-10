@@ -269,6 +269,10 @@ public class playerscript : MonoBehaviour
             SoundtrackSourse.clip = SoundtrackCidade;
             SoundtrackSourse.volume = SoundtrackSourse.volume * 0.7f;
         }
+        else if(SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Ending"))
+        {
+            
+        }
         else
         {
             SoundtrackSourse.clip = SoundTrackHouse;

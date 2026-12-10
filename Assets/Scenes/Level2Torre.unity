@@ -47296,6 +47296,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4732497464173465676, guid: 39c1a518b57ee4248aad80448a7bcff3, type: 3}
   m_PrefabInstance: {fileID: 1218210129}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1218210131 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9023529110174956530, guid: 39c1a518b57ee4248aad80448a7bcff3, type: 3}
+  m_PrefabInstance: {fileID: 1218210129}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &1218542989
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63693,7 +63704,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f24acc0cfb58324cb66aef920259778, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadNextSceneScript
-  Texto: {fileID: 0}
+  Texto: {fileID: 1218210131}
 --- !u!65 &1784628066
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -63709,7 +63720,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
