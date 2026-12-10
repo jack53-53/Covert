@@ -7,7 +7,7 @@ public class WireScript : MonoBehaviour
     public Transform Pole1;
     public Transform Pole2;
 
-    [Range(0, 10)]
+    [Range(0, 10)]//trava a setting de 0 a 10
     public float Sag = 2f;
 
     public int Segments = 20;

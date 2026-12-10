@@ -10,22 +10,25 @@ public class WireManagerScript : MonoBehaviour
     [ContextMenu("Generate Wires")]
     public void GenerateWires()
     {
-        // Remove previously generated wires
+        //tira os fios antigos
         Transform old = transform.Find("GeneratedWires");
 
         if (old != null)
+        {
             DestroyImmediate(old.gameObject);
+        }
 
+        //cria um gameobject e dai coloca os fios como seu filho
         GameObject container = new GameObject("GeneratedWires");
         container.transform.SetParent(transform);
 
-        // Go through every pole except the last
+        // Procura todos os postes, ignorando o mais recente
         for (int p = 0; p < PoleParent.childCount - 1; p++)
         {
             Transform Pole1 = PoleParent.GetChild(p);
             Transform Pole2 = PoleParent.GetChild(p + 1);
 
-            // Connect all 9 points
+            // Conecta um com o outro
             for (int i = 0; i < 9; i++)
             {
                 Transform Point1 = Pole1.Find("Connection_" + i);
@@ -33,13 +36,11 @@ public class WireManagerScript : MonoBehaviour
 
                 if (Point1 == null || Point2 == null)
                 {
-                    Debug.LogWarning("Missing connection " + i);
+                    Debug.LogWarning("SEM PONTA " + i);
                     continue;
                 }
 
-                GameObject Wire = new GameObject(
-                    "Wire_" + p + "_" + i
-                );
+                GameObject Wire = new GameObject("Wire_" + p + "_" + i);
 
                 Wire.transform.SetParent(container.transform);
 
@@ -57,7 +58,5 @@ public class WireManagerScript : MonoBehaviour
                 LR.material = WireMaterial;
             }
         }
-
-        Debug.Log("Wires generated!");
     }
 }

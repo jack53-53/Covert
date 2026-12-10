@@ -26,6 +26,11 @@ public class EnemyScript : MonoBehaviour
     public float ChanceThatGetsAddedWhenHeMisses = 10;
     public float ChanceThatGetsRemovedWhenHeHits = 40;
     public Rigidbody RB;
+    public Animator Anim;
+    public AudioClip[] VoiceLinesIdle; 
+    public AudioClip[] VoiceLinesChasing;
+    public AudioClip[] VoiceLinesSpotted;
+    public AudioClip[] VoiceLinesScream;
     public NavMeshAgent _agent;
     public GameObject RagdollPrefab;
     public GameObject GibsPrefab;
