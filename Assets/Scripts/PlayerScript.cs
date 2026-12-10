@@ -209,6 +209,7 @@ public class playerscript : MonoBehaviour
     public AudioClip SoundtrackFight;
     public AudioClip SoundTrackHouse;
     public AudioClip SoundtrackFight2;
+    public AudioClip SoundtrackCidade;
     public AudioClip HitMarkerSound;
     public AudioClip TakeDamageSound;
     public AudioSource SoundtrackSourse;
@@ -262,6 +263,11 @@ public class playerscript : MonoBehaviour
         else if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Level2Torre"))
         {
             SoundtrackSourse.clip = SoundtrackFight2;
+        }
+        else if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Rua2New"))
+        {
+            SoundtrackSourse.clip = SoundtrackCidade;
+            SoundtrackSourse.volume = SoundtrackSourse.volume * 0.7f;
         }
         else
         {

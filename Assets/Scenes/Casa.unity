@@ -606,6 +606,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnPlayerIntoTerroristScript
   Narracao: {fileID: 8300000, guid: fef4b306d39f5ce4bb85f313152e1069, type: 3}
+  SC: {fileID: 734314937}
 --- !u!65 &222116660
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6226,6 +6227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Texto: {fileID: 1026762119}
+  PdSair: 0
 --- !u!65 &734314938
 BoxCollider:
   m_ObjectHideFlags: 0

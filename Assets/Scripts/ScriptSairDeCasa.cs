@@ -5,12 +5,12 @@ using UnityEngine.SceneManagement;
 public class ScriptSairDeCasa : MonoBehaviour
 {
     public TextMeshProUGUI Texto;
+    public bool PdSair;
     private void OnTriggerEnter(Collider other)
     {
         if(other.GetComponent<playerscript>() != null)
         {
-            playerscript PS = other.GetComponent<playerscript>();
-            if(PS.IsCivillian == false)
+            if (PdSair)
             {
                 if (Texto != null)
                 {
@@ -21,6 +21,7 @@ public class ScriptSairDeCasa : MonoBehaviour
                 SceneManager.LoadScene("EasterEgg");
                 //SceneManager.LoadScene("Level1Torre");
             }
+
         }
     }
 }

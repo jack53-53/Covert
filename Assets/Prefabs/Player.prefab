@@ -4189,6 +4189,7 @@ MonoBehaviour:
   SoundtrackFight: {fileID: 8300000, guid: 03dd7259a7bba5041bbab683fde8e9be, type: 3}
   SoundTrackHouse: {fileID: 8300000, guid: 75b3eac6bab890b458f9f531c45ddc26, type: 3}
   SoundtrackFight2: {fileID: 8300000, guid: b7ad68037b96e094996a9555443d820d, type: 3}
+  SoundtrackCidade: {fileID: 8300000, guid: ed6b1c49fe8fbd34e9c681d335ebec1c, type: 3}
   HitMarkerSound: {fileID: 8300000, guid: 0c2d02a113117e64787f727e25feb509, type: 3}
   TakeDamageSound: {fileID: 8300000, guid: 769589ab98638dd4485288dc2a1b3cff, type: 3}
   SoundtrackSourse: {fileID: 1486783608323403375}
