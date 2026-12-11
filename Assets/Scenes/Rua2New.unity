@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (90)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -282.41592
@@ -301,6 +305,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.46999
@@ -379,6 +387,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -338.13406
@@ -435,6 +447,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (159)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -665,6 +681,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (106)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -293.85593
@@ -721,6 +741,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (48)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -799,6 +823,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1514,6 +1542,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 30035368}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 30035369}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &30035365 stripped
 GameObject:
@@ -1576,6 +1607,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &30035369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30035365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 2f0f1f22628414042b09726369e0bbf2, type: 3}
 --- !u!1 &30663818
 GameObject:
   m_ObjectHideFlags: 0
@@ -1727,6 +1771,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &33119418
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 33119421}
+  - component: {fileID: 33119420}
+  - component: {fileID: 33119419}
+  m_Layer: 0
+  m_Name: Point Light (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &33119419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33119418}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &33119420
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33119418}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &33119421
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33119418}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -10.33, y: 4.95, z: -3.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &37697823
 GameObject:
   m_ObjectHideFlags: 0
@@ -1889,6 +2060,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (46)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2215,6 +2390,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (157)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -203.8499
@@ -2281,6 +2460,133 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!1 &40828776
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 40828779}
+  - component: {fileID: 40828778}
+  - component: {fileID: 40828777}
+  m_Layer: 0
+  m_Name: Point Light (10)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &40828777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40828776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &40828778
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40828776}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &40828779
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40828776}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -163.9, y: 4.95, z: 356.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &42504836
 GameObject:
   m_ObjectHideFlags: 0
@@ -2910,6 +3216,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 57456168}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 57456169}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &57456166 stripped
 GameObject:
@@ -2959,6 +3268,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &57456169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 57456166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 1cbc934fde494824c9270259520e735e, type: 3}
 --- !u!1001 &58571185
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2970,6 +3292,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (123)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3419,6 +3745,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (89)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -288.97592
@@ -3587,6 +3917,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (33)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3908,6 +4242,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -329.78
@@ -4166,6 +4504,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (52)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4717,6 +5059,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (167)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -200.6599
@@ -4794,6 +5140,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (60)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5024,6 +5374,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (40)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.95999
@@ -5101,6 +5455,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (108)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5331,6 +5689,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (52)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -320.55002
@@ -5387,6 +5749,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (31)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5577,6 +5943,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (73)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5836,6 +6206,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 127637811}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 127637812}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &127637809 stripped
 GameObject:
@@ -5885,6 +6258,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &127637812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127637809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: d818043bccbea3e439097a5e4472eed9, type: 3}
 --- !u!1 &128615284
 GameObject:
   m_ObjectHideFlags: 0
@@ -6423,6 +6809,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -191.33998
@@ -6652,6 +7042,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (151)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -203.53989
@@ -6729,6 +7123,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (85)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6959,6 +7357,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (96)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -192.3399
@@ -7153,6 +7555,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (65)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7522,6 +7928,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &170863476
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 170863479}
+  - component: {fileID: 170863478}
+  - component: {fileID: 170863477}
+  m_Layer: 0
+  m_Name: Point Light (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &170863477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 170863476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &170863478
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 170863476}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &170863479
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 170863476}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -48.1, y: 4.95, z: 100.2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &174591871
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7639,6 +8172,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (154)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8373,6 +8910,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (32)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -335.3
@@ -8429,6 +8970,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (47)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8619,6 +9164,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (115)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9038,6 +9587,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (60)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9622,6 +10175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (72)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -284.54593
@@ -9941,6 +10498,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (164)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -194.41989
@@ -10169,6 +10730,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (67)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10670,6 +11235,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (35)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -333.28998
@@ -10726,6 +11295,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (155)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11482,6 +12055,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -346.43002
@@ -11763,6 +12340,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (67)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -316.66592
@@ -11819,6 +12400,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (50)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12082,6 +12667,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (134)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12645,6 +13234,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (137)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -201.37988
@@ -12722,6 +13315,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (96)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -13675,6 +14272,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (56)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -311.86002
@@ -13785,6 +14386,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 294150795}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 294150796}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &294150792 stripped
 GameObject:
@@ -13847,6 +14451,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &294150796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294150792}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: d91aac573dac5bc458ef8400db507a5b, type: 3}
 --- !u!1 &294783163
 GameObject:
   m_ObjectHideFlags: 0
@@ -14704,6 +15321,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (78)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -283.86594
@@ -14942,6 +15563,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (55)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.65
@@ -15008,6 +15633,133 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!1 &311817551
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 311817554}
+  - component: {fileID: 311817553}
+  - component: {fileID: 311817552}
+  m_Layer: 0
+  m_Name: Point Light (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &311817552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311817551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &311817553
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311817551}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &311817554
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311817551}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -39.3, y: 4.95, z: 61.9}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &316812208
 GameObject:
   m_ObjectHideFlags: 0
@@ -15512,6 +16264,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (168)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -202.69989
@@ -15589,6 +16345,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (69)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15970,6 +16730,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (66)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -191.54999
@@ -16299,6 +17063,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (53)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -16710,6 +17478,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (66)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -285.28592
@@ -16766,6 +17538,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (42)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -17732,6 +18508,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (163)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -204.2399
@@ -18395,6 +19175,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 395658289}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 395658290}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &395658285 stripped
 GameObject:
@@ -18457,6 +19240,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &395658290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 395658285}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: b60a794a2a7515e4d9d3c3f49e89e3c3, type: 3}
 --- !u!1 &396034684 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 635547659545568360, guid: 328fbe6874c0e6d4ca7a3bedb754578b, type: 3}
@@ -18750,6 +19546,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -188.42
@@ -18987,6 +19787,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 412386515}
+    - targetCorrespondingSourceObject: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 412386516}
   m_SourcePrefab: {fileID: 100100000, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
 --- !u!1 &412386514 stripped
 GameObject:
@@ -19006,6 +19809,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &412386516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 412386514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 0709a89f37e331e4b9db6fa10bd06df3, type: 3}
 --- !u!1001 &413450931
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19017,6 +19833,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (165)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -19528,6 +20348,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (65)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -291.84592
@@ -19879,6 +20703,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 424148149}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 424148150}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &424148146 stripped
 GameObject:
@@ -19941,6 +20768,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &424148150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424148146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 4c1cfeb1da0433148a23ebabfcc8a0c7, type: 3}
 --- !u!1 &429006820
 GameObject:
   m_ObjectHideFlags: 0
@@ -20104,6 +20944,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (118)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.30989
@@ -20266,6 +21110,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 437311602}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 437311603}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &437311599 stripped
 GameObject:
@@ -20328,6 +21175,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &437311603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 437311599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 1dbe4149bab72bb4e9cd24038b2f77b0, type: 3}
 --- !u!1 &437442020
 GameObject:
   m_ObjectHideFlags: 0
@@ -20561,6 +21421,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (71)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -190.21999
@@ -20638,6 +21502,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (136)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20717,6 +21585,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (107)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -286.93594
@@ -20773,6 +21645,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (93)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20851,6 +21727,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (99)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21080,6 +21960,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (130)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21985,6 +22869,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (61)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -317.4059
@@ -22263,6 +23151,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (95)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -288.43594
@@ -22432,6 +23324,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (111)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -196.2999
@@ -22509,6 +23405,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (78)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22699,6 +23599,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (44)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24435,6 +25339,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -330.52
@@ -24491,6 +25399,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24662,6 +25574,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (124)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.6199
@@ -24739,6 +25655,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (162)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24910,6 +25830,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (160)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26019,6 +26943,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -196.93
@@ -26096,6 +27024,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (59)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26283,6 +27215,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (148)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26613,6 +27549,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (73)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -27253,6 +28193,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (121)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28464,6 +29408,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (108)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -280.37595
@@ -28568,6 +29516,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 591996141}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 591996142}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &591996140 stripped
 GameObject:
@@ -28587,6 +29538,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &591996142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591996140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: d91aac573dac5bc458ef8400db507a5b, type: 3}
 --- !u!1001 &592284546
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28598,6 +29562,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (41)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28806,6 +29774,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (86)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29041,6 +30013,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (98)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -196.79991
@@ -29118,6 +30094,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (138)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29313,6 +30293,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (103)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29522,6 +30506,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -346.97
@@ -29578,6 +30566,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (97)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29930,6 +30922,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 633951961}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 633951962}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &633951958 stripped
 GameObject:
@@ -29992,6 +30987,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &633951962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 633951958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 71bba52b02dd75147a267a31e86097fa, type: 3}
 --- !u!1 &639509150
 GameObject:
   m_ObjectHideFlags: 0
@@ -30155,6 +31163,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -352.67
@@ -30211,6 +31223,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (36)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -30440,6 +31456,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (100)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -30800,6 +31820,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (79)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -315.26593
@@ -31158,6 +32182,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (158)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32259,6 +33287,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -350.5341
@@ -32315,6 +33347,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (125)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32568,6 +33604,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (43)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.11
@@ -32645,6 +33685,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (83)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32853,6 +33897,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (45)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34389,6 +35437,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -334.03
@@ -34445,6 +35497,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (71)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34771,6 +35827,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (35)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -195.92
@@ -34955,6 +36015,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (81)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -302.75186
@@ -35011,6 +36075,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (63)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -35595,6 +36663,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (54)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -319.05002
@@ -35834,6 +36906,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (119)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -36331,6 +37407,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (87)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -37472,6 +38552,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (64)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -298.7659
@@ -37679,6 +38763,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (70)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -37982,6 +39070,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (82)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -296.62592
@@ -38038,6 +39130,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (75)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38247,6 +39343,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (106)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -200.94989
@@ -38399,6 +39499,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (114)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -201.98988
@@ -38476,6 +39580,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (69)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38581,6 +39689,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 534280980938320949, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 843797066}
+    - targetCorrespondingSourceObject: {fileID: 534280980938320949, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 843797067}
   m_SourcePrefab: {fileID: 100100000, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
 --- !u!1 &843797065 stripped
 GameObject:
@@ -38600,6 +39711,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &843797067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 843797065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 186bc72257ede144880885c237fac574, type: 3}
 --- !u!1 &845273690
 GameObject:
   m_ObjectHideFlags: 0
@@ -39026,6 +40150,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (83)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -39846,6 +40974,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (109)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -40996,6 +42128,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (72)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -191.87997
@@ -41375,6 +42511,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (99)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -42133,6 +43273,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (145)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -203.30989
@@ -42210,6 +43354,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (153)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -42864,6 +44012,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -189.68
@@ -43232,6 +44384,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &979667593
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 979667596}
+  - component: {fileID: 979667595}
+  - component: {fileID: 979667594}
+  m_Layer: 0
+  m_Name: Point Light (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &979667594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 979667593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &979667595
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 979667593}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &979667596
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 979667593}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -37.3, y: 4.95, z: 46.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &982431379
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43243,6 +44522,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (98)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -43300,6 +44583,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (56)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -43732,6 +45019,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -344.93002
@@ -43971,6 +45262,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (152)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.6999
@@ -44157,6 +45452,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (105)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -45666,6 +46965,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (93)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -301.48187
@@ -45748,6 +47051,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -46725,6 +48032,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (79)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.06989
@@ -46953,6 +48264,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (128)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -47333,6 +48648,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (68)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -47805,6 +49124,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (135)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.55989
@@ -48185,6 +49508,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (85)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -314.53592
@@ -48380,6 +49707,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -195.59001
@@ -48457,6 +49788,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -48986,6 +50321,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (77)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -191.6
@@ -49215,6 +50554,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (104)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -306.25595
@@ -49260,6 +50603,133 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+--- !u!1 &1103585095
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1103585098}
+  - component: {fileID: 1103585097}
+  - component: {fileID: 1103585096}
+  m_Layer: 0
+  m_Name: Point Light (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1103585096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103585095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1103585097
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103585095}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1103585098
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103585095}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -34, y: 4.95, z: 7.06}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1105383755
 GameObject:
   m_ObjectHideFlags: 0
@@ -50115,6 +51585,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -349.84
@@ -50695,6 +52169,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -349.1
@@ -50903,6 +52381,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (100)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -200.6199
@@ -50980,6 +52462,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (95)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -51511,6 +52997,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (110)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -52131,6 +53621,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &1156006144
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1156006147}
+  - component: {fileID: 1156006146}
+  - component: {fileID: 1156006145}
+  m_Layer: 0
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1156006145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1156006144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1156006146
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1156006144}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1156006147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1156006144}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 17.89, y: 4.95, z: 0.31}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1156259601 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4925342366407365782, guid: 1652121f979060240899c275888b11d0, type: 3}
@@ -52147,6 +53764,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -52204,6 +53825,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (49)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -52806,6 +54431,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (140)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.1599
@@ -52883,6 +54512,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (37)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -53201,6 +54834,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (80)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -195.8699
@@ -53506,6 +55143,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (122)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -53998,6 +55639,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (59)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -54509,6 +56154,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (117)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -196.52989
@@ -54869,6 +56518,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1214121916}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1214121917}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &1214121913 stripped
 GameObject:
@@ -54931,6 +56583,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &1214121917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214121913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 7344c9b53e8ec4c4ebb4f949e4ee8a91, type: 3}
 --- !u!1 &1218716408
 GameObject:
   m_ObjectHideFlags: 0
@@ -56023,6 +57688,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1231294953}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1231294954}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &1231294950 stripped
 GameObject:
@@ -56085,6 +57753,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &1231294954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1231294950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 5cf9df56c93b79146b9e9e3a96fba5e9, type: 3}
 --- !u!1 &1233487548
 GameObject:
   m_ObjectHideFlags: 0
@@ -57364,6 +59045,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (29)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -337.43997
@@ -58059,6 +59744,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (89)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -58891,6 +60580,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1271691753}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1271691754}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &1271691751 stripped
 GameObject:
@@ -58940,6 +60632,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1271691754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1271691751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 4111915301a0c244798c83f597b7ae32, type: 3}
 --- !u!1 &1272483634
 GameObject:
   m_ObjectHideFlags: 0
@@ -59103,6 +60808,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (45)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.82999
@@ -59180,6 +60889,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (74)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -59350,6 +61063,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (142)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -59692,6 +61409,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (48)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -323.22
@@ -59748,6 +61469,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (91)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -61157,6 +62882,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (126)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -202.52989
@@ -61235,6 +62964,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (81)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.6499
@@ -61312,6 +63045,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (55)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -62220,6 +63957,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (27)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.11
@@ -63062,6 +64803,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (30)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -63994,6 +65739,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (90)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -65051,6 +66800,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -66451,6 +68204,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (77)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -290.42593
@@ -66608,6 +68365,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -66778,6 +68539,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (47)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -323.96
@@ -66834,6 +68599,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (33)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -67043,6 +68812,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (62)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -311.16592
@@ -67100,6 +68873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -351.17
@@ -67156,6 +68933,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -67386,6 +69167,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (63)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.78
@@ -67615,6 +69400,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (53)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -189.18999
@@ -67794,6 +69583,133 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 103.481}
+--- !u!1 &1442182935
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1442182938}
+  - component: {fileID: 1442182937}
+  - component: {fileID: 1442182936}
+  m_Layer: 0
+  m_Name: Point Light (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1442182936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442182935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1442182937
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442182935}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1442182938
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442182935}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 11.48, y: 4.95, z: -1.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1442203846
 GameObject:
   m_ObjectHideFlags: 0
@@ -68329,6 +70245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.42001
@@ -68406,6 +70326,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (84)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -68896,6 +70820,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -356.08
@@ -69104,6 +71032,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (87)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -302.02185
@@ -69311,6 +71243,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (61)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -69715,6 +71651,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (88)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -295.8959
@@ -70034,6 +71974,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (74)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -70934,6 +72878,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (112)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.0799
@@ -71011,6 +72959,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (102)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -71616,6 +73568,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (133)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.09988
@@ -71850,6 +73806,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.63
@@ -71927,6 +73887,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (70)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -72096,6 +74060,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (46)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -72404,6 +74372,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (75)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.49998
@@ -72481,6 +74453,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -72925,7 +74901,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 2
+  m_Lightmapping: 1
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
@@ -73226,6 +75202,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (92)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -73547,6 +75527,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (82)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.6899
@@ -73737,6 +75721,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (29)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.81001
@@ -73814,6 +75802,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (113)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -74262,6 +76254,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (64)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.65
@@ -74340,6 +76336,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -305.58594
@@ -74396,6 +76396,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (30)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -74847,6 +76851,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -342.82593
@@ -74903,6 +76911,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -75414,6 +77426,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (149)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.6299
@@ -75491,6 +77507,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (76)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -75871,6 +77891,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (127)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -76403,6 +78427,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.23999
@@ -76480,6 +78508,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (54)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -77199,6 +79231,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -341.42593
@@ -77406,6 +79442,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (105)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -77641,6 +79681,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (41)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.56999
@@ -77718,6 +79762,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -78484,6 +80532,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (139)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.35
@@ -79015,6 +81067,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (50)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -321.82
@@ -79071,6 +81127,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (86)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -79149,6 +81209,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (88)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -79357,6 +81421,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (156)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -79855,6 +81923,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (129)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.2299
@@ -80193,6 +82265,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (132)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -202.91989
@@ -80270,6 +82346,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (62)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -80677,6 +82757,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (146)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -193.3899
@@ -81017,6 +83101,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (116)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -82210,6 +84298,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (58)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.33998
@@ -82288,6 +84380,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (166)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -198.8799
@@ -82365,6 +84461,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -83403,6 +85503,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -336.02
@@ -83636,6 +85740,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (58)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -83918,6 +86026,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -190.07999
@@ -83984,6 +86096,133 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!1 &1777869872
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1777869875}
+  - component: {fileID: 1777869874}
+  - component: {fileID: 1777869873}
+  m_Layer: 0
+  m_Name: Point Light (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1777869873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777869872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1777869874
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777869872}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1777869875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777869872}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -98.1, y: 4.95, z: 221.3}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1781182873
 GameObject:
   m_ObjectHideFlags: 0
@@ -84371,6 +86610,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (141)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -84855,6 +87098,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -197.24
@@ -85072,6 +87319,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &1804498323
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1804498326}
+  - component: {fileID: 1804498325}
+  - component: {fileID: 1804498324}
+  m_Layer: 0
+  m_Name: Point Light (9)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1804498324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804498323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1804498325
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804498323}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1804498326
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804498323}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -142.6, y: 4.95, z: 313.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1805264076
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -85083,6 +87457,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (102)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -85762,6 +88140,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (91)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -87012,6 +89394,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -188.6101
@@ -87241,6 +89627,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -189.35
@@ -87372,6 +89762,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1851448506}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1851448507}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &1851448503 stripped
 GameObject:
@@ -87434,6 +89827,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &1851448507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1851448503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 26b2beacc2c9f6f4095b7738dadfaf50, type: 3}
 --- !u!1 &1859195244
 GameObject:
   m_ObjectHideFlags: 0
@@ -87710,6 +90116,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (43)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -327.11002
@@ -87766,6 +90176,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (143)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -87956,6 +90370,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -88433,6 +90851,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (80)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -309.02594
@@ -88489,6 +90911,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (42)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -88982,6 +91408,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (44)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -199.5
@@ -89059,6 +91489,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -89418,6 +91852,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (147)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -90027,6 +92465,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (84)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -91598,6 +94040,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (150)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -201.66989
@@ -91978,6 +94424,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (169)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -204.56989
@@ -92160,6 +94610,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 534280980938320949, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1945309865}
+    - targetCorrespondingSourceObject: {fileID: 534280980938320949, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1945309866}
   m_SourcePrefab: {fileID: 100100000, guid: 47b777cc92b029a4083e52e9336c4df1, type: 3}
 --- !u!1 &1945309864 stripped
 GameObject:
@@ -92179,6 +94632,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &1945309866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1945309864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: 143b7d2459759324381b6fecfdd778df, type: 3}
 --- !u!1 &1946040620
 GameObject:
   m_ObjectHideFlags: 0
@@ -92302,6 +94768,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (101)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -92510,6 +94980,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (36)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -92727,6 +95201,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1963254403}
+    - targetCorrespondingSourceObject: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1963254404}
   m_SourcePrefab: {fileID: 100100000, guid: 7441771c95372274691a88faccb80494, type: 3}
 --- !u!1 &1963254402 stripped
 GameObject:
@@ -92746,6 +95223,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnSlightlyAtStartScript
   TurnAmmount: 10
+--- !u!114 &1963254404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1963254402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54e5b4c23be4a54cbffadd8ce643761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcScript
+  Dialogo: {fileID: 8300000, guid: dcaa543627f78a144b94d334fa167121, type: 3}
 --- !u!1 &1974438854
 GameObject:
   m_ObjectHideFlags: 0
@@ -93059,6 +95549,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (68)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -93940,6 +96434,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -190.62
@@ -94220,6 +96718,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -348.42
@@ -94388,6 +96890,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (161)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -94617,6 +97123,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (92)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -95323,6 +97833,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (94)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -200.2299
@@ -95551,6 +98065,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -95805,6 +98323,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -321.09
@@ -95861,6 +98383,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -95939,6 +98465,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (131)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -96320,6 +98850,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -347.7
@@ -96601,6 +99135,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -97035,6 +99573,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (94)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -295.35593
@@ -97304,6 +99846,10 @@ PrefabInstance:
     - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Name
       value: FANCY (40)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -97720,6 +100266,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (76)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -297.34592
@@ -98113,6 +100663,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FANCY (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 1164967802379762255, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1972889618993684725, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -342.14594
@@ -98281,6 +100835,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -98537,6 +101095,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (144)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -201.4399
@@ -98614,6 +101176,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (104)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -98693,6 +101259,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: VOGABOND (120)
       objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
       value: -202.21988
@@ -98770,6 +101340,10 @@ PrefabInstance:
     - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_Name
       value: VOGABOND (32)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2802007404113657333, guid: 7441771c95372274691a88faccb80494, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3290277894441740111, guid: 7441771c95372274691a88faccb80494, type: 3}
       propertyPath: m_LocalPosition.x
@@ -98988,6 +101562,133 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &2144280154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2144280157}
+  - component: {fileID: 2144280156}
+  - component: {fileID: 2144280155}
+  m_Layer: 0
+  m_Name: Point Light (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2144280155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2144280154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &2144280156
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2144280154}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 40.03
+  m_Range: 38.29
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &2144280157
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2144280154}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -72.5, y: 4.95, z: 155.9}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &461594381766167741 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4925342366407365782, guid: 1652121f979060240899c275888b11d0, type: 3}
@@ -99546,3 +102247,14 @@ SceneRoots:
   - {fileID: 1097393845}
   - {fileID: 1735894056}
   - {fileID: 668063758}
+  - {fileID: 1156006147}
+  - {fileID: 1442182938}
+  - {fileID: 33119421}
+  - {fileID: 1103585098}
+  - {fileID: 979667596}
+  - {fileID: 311817554}
+  - {fileID: 170863479}
+  - {fileID: 2144280157}
+  - {fileID: 1777869875}
+  - {fileID: 1804498326}
+  - {fileID: 40828779}

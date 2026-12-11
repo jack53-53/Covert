@@ -262,6 +262,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8538253070642565970}
     m_Modifications:
+    - target: {fileID: -7266126762013813718, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 134142317237773738, guid: 870a570668a1b1b44a06199de7e449d4, type: 3}
       propertyPath: m_Layer
       value: 7
