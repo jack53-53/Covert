@@ -479,16 +479,8 @@ public class playerscript : MonoBehaviour
             Time.timeScale = 1f;
         }
 
-        if (cameraRoll != targetRoll)
-        {
-            t = Time.deltaTime * 1;
-            cameraRoll = Mathf.Lerp(cameraRoll, targetRoll, t * 8f);
-            PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch + damagePitchOffset, 0f, cameraRoll);
-        }
-        else
-        {
-            t = 0f;
-        }
+        cameraRoll = Mathf.Lerp(cameraRoll, targetRoll, Time.deltaTime * 8f);
+        PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch + damagePitchOffset,0f,cameraRoll);
 
         if (Pulou)
         {
