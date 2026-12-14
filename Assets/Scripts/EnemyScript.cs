@@ -404,10 +404,29 @@ public class EnemyScript : MonoBehaviour
 
         if (HP <= 0)
         { //ta trigando duas vezes quando explodido por um barril
-            GameObject ragdoll = Instantiate(RagdollPrefab, new Vector3(transform.position.x, transform.position.y - 1, transform.position.z), transform.rotation);
-            Rigidbody Rb = ragdoll.transform.GetChild(0).GetComponent<Rigidbody>();
-            Rb.angularVelocity = RB.angularVelocity;
-            GameObject G = Instantiate(Drop[UnityEngine.Random.Range(0, Drop.Length)], this.transform.position, Quaternion.identity);
+            GameObject ragdoll = Instantiate(RagdollPrefab,new Vector3(transform.position.x, transform.position.y - 1, transform.position.z),transform.rotation);
+
+            Rigidbody[] ragdollBodies = ragdoll.GetComponentsInChildren<Rigidbody>();
+
+            Vector3 inheritedVelocity = Vector3.zero;
+            Vector3 inheritedAngularVelocity = Vector3.zero;
+
+            if (RB != null)
+            {
+                inheritedVelocity = RB.linearVelocity;
+                inheritedAngularVelocity = RB.angularVelocity;
+            }
+
+            if (ragdollBodies.Length > 0)
+            {
+                foreach (Rigidbody body in ragdollBodies)
+                {
+                    body.linearVelocity = inheritedVelocity;
+                    body.angularVelocity = inheritedAngularVelocity;
+                }
+            }
+
+            GameObject G = Instantiate(Drop[UnityEngine.Random.Range(0, Drop.Length)],transform.position, Quaternion.identity);
             Destroy(gameObject);
             return true;
         }

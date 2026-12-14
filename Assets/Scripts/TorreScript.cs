@@ -11,6 +11,9 @@ public class TorreScript : MonoBehaviour
     void Update()
     {
         Distancia = Vector3.Distance(PlayerTramsfpr.position, this.gameObject.transform.position);
-        AS.volume = Mathf.InverseLerp(0f, DistanciaPraDiminuirOSom, Distancia);
+        if(Distancia < DistanciaPraDiminuirOSom)
+        {
+            AS.volume = Mathf.InverseLerp(0f, DistanciaPraDiminuirOSom, Distancia);
+        }
     }
 }

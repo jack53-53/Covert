@@ -26,8 +26,8 @@ public class LoadNextSceneScript : MonoBehaviour
             GameManagerScript.instance.DoideraMagLast = PS._doideraMAG;
             GameManagerScript.instance.lastTorch = PS.Lanterna.activeSelf;
             GameManagerScript.instance.LastScene = SceneManager.GetActiveScene().buildIndex;
-            SceneManager.LoadScene("EasterEgg");
-            //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            //SceneManager.LoadScene("EasterEgg");
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
     }
 }

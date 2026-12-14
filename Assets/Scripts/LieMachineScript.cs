@@ -36,6 +36,17 @@ public class LieMachineScript : MonoBehaviour
             {
                 Criancas[i].gameObject.SetActive(false);
             }
+            AudioSource[] Sons = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
+
+            for (int i = 0; i < Sons.Length; i++)
+            {
+                if (Sons[i].clip != null && Sons[i].clip.name == "freesound_community-clat-96058")
+                {
+                    continue;
+                }
+
+                Sons[i].enabled = false;
+            }
         }
     }
 }

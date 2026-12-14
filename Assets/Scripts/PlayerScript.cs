@@ -135,6 +135,7 @@ public class playerscript : MonoBehaviour
     [Header("SE TIVER DIFERENTES PNGS PRA ARMA TEM QUE FICAR AQ")]
     public GameObject MuzzlePrefab;
     public RawImage Mira;
+    public Image MiraReload;
     public TextMeshProUGUI debugTXT;
     public TextMeshProUGUI vidaTXT;
     public TextMeshProUGUI ammoTXT;
@@ -152,10 +153,14 @@ public class playerscript : MonoBehaviour
     private string writeToScreen;
     private bool lifeIsGoingDown;
     private bool canFire = true;
-    private bool CameraIsRecovering;
+    public GameObject PauseStuff;
+    public TextMeshProUGUI ReloadText;
+    public TextMeshProUGUI OverHealText;
     public float TempoParaDamageIndicatorDesaparecer;
     public DamageIndicatorScript DMGSetaScript;
+    public GameObject HUD;
     public GameObject BloodSplatterEffect;
+    public TextMeshProUGUI SubtitlesText;
     private bool IsDeploying;
     private float deployTimer;
     public Color CorKillScreenEffect;
@@ -210,6 +215,7 @@ public class playerscript : MonoBehaviour
     public AudioClip SoundTrackHouse;
     public AudioClip SoundtrackFight2;
     public AudioClip SoundtrackCidade;
+    public AudioClip SoundtrackMenu;
     public AudioClip HitMarkerSound;
     public AudioClip TakeDamageSound;
     public AudioSource SoundtrackSourse;
@@ -267,7 +273,10 @@ public class playerscript : MonoBehaviour
         else if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Rua2New"))
         {
             SoundtrackSourse.clip = SoundtrackCidade;
-            SoundtrackSourse.volume = SoundtrackSourse.volume * 0.7f;
+        }
+        else if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("MenuPrincipal"))
+        {
+            SoundtrackSourse.clip = SoundtrackMenu;
         }
         else if(SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Ending"))
         {
@@ -319,13 +328,28 @@ public class playerscript : MonoBehaviour
             }
         }
 
-        if (_tempodrillaudio > 0)
+        if (Reloading) //fiz desse jeito pq sei que calls para a ui comem performance
         {
-            //SoundFxManager.instance.PlaySoundClip(DrillShoot, this.transform, GameManagerScript.instance.SoundFxVolume ,2f, 2f); //ISSO SO SPAMMA O AUDIO
+            if (ReloadText.text == "")
+            {
+                ReloadText.text = "RELOADING!";
+            }
         }
-        _tempodrillaudio -= Time.deltaTime;
+        else
+        {
+            if (ReloadText.text == "RELOADING!")
+            {
+                ReloadText.text = "";
+            }
+        }
 
-        RaycastHit hitou;
+            //if (_tempodrillaudio > 0)
+            //{
+            //    //SoundFxManager.instance.PlaySoundClip(DrillShoot, this.transform, GameManagerScript.instance.SoundFxVolume ,2f, 2f); //ISSO SO SPAMMA O AUDIO
+            //}
+            //_tempodrillaudio -= Time.deltaTime;
+
+            RaycastHit hitou;
         if (Physics.Raycast(PlayerCamera.transform.position, PlayerCamera.transform.TransformDirection(Vector3.forward), out hitou, Mathf.Infinity))
         {
             Debug.DrawRay(PlayerCamera.transform.position, PlayerCamera.transform.TransformDirection(Vector3.forward) * hitou.distance, Color.yellow);
@@ -338,7 +362,6 @@ public class playerscript : MonoBehaviour
             {
                 Mira.color = Color.white;
             }
-
         }
         if (_TempoPraVerSeOEfeitoQuebrou < 0 && KillEffect.color.a > 0)
         {
@@ -378,9 +401,6 @@ public class playerscript : MonoBehaviour
         {
             DistanceTravelled = 0f;
         }
-
-
-
         //Debug.Log(canFire);
         // Debug.Log(hasPlayedSkull);
         if (HP < 20 && !hasPlayedSkull)
@@ -428,41 +448,22 @@ public class playerscript : MonoBehaviour
             //SoundtrackSourse.Pause();
             Time.timeScale = 0f;
             UnityEngine.Cursor.lockState = CursorLockMode.Confined;
-            foreach (Transform child in SliderSens.transform)
-            {
-                child.gameObject.SetActive(true);
-            }
-            foreach (Transform child in SliderFX.transform)
-            {
-                child.gameObject.SetActive(true);
-            }
-            foreach (Transform child in SliderMusica.transform)
-            {
-                child.gameObject.SetActive(true);
-            }
+            PauseStuff.SetActive(true);
             GameManagerScript.instance.Sensitivity = SliderSens.value;
             GameManagerScript.instance.SoundFxVolume = SliderFX.value;
             GameManagerScript.instance.SoundMusicVolume = SliderMusica.value;
             SoundtrackSourse.volume = GameManagerScript.instance.SoundMusicVolume;
             exitTXT.gameObject.SetActive(true);
+            ReloadText.text = ""; //player nao vai conseguir atirar depois do texto sumir se ela pausar, duvido que va causar confusao
+            OverHealText.text = "";
         }
         else
         {
             UnityEngine.Cursor.lockState = CursorLockMode.Locked;
             //PlayerCamera.transform.localRotation = Quaternion.Euler(cameraPitch, 0f, cameraRoll);
             exitTXT.gameObject.SetActive(false);
-            foreach (Transform child in SliderSens.transform)
-            {
-                child.gameObject.SetActive(false);
-            }
-            foreach (Transform child in SliderFX.transform)
-            {
-                child.gameObject.SetActive(false);
-            }
-            foreach (Transform child in SliderMusica.transform)
-            {
-                child.gameObject.SetActive(false);
-            }
+            PauseStuff.SetActive(false);
+
             Vector2 lookInput = Vector2.zero;
             if (SystemInfo.deviceType == DeviceType.Handheld)
             {
@@ -488,6 +489,34 @@ public class playerscript : MonoBehaviour
         {
             t = 0f;
         }
+
+        if (Pulou)
+        {
+            //transform.position = new Vector3(transform.position.x, transform.position.y + jumpStrenght, transform.position.z);RaycastHit hit;
+            if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.down), 1.2f) && _timerBetweenJumps < 0)
+            {
+                RB.AddForce(new Vector3(0, jumpStrenght, 0));
+                RB.AddForce(this.gameObject.transform.forward * SpeedBoost);
+                //Pulou = false; //buffer(?) //ficou muito ruim
+                _timerBetweenJumps = timeBetweenJumps;
+            }
+            Pulou = false;
+        }
+        _timerBetweenJumps -= Time.deltaTime;
+
+        if (Sprayou)
+        {
+            RaycastHit hit;
+            if (Physics.Raycast(PlayerCamera.transform.position, PlayerCamera.transform.forward, out hit, 5f, layerMask))
+            {
+                Quaternion rotation = Quaternion.LookRotation(-hit.normal, PlayerCamera.transform.up);
+
+                GameObject spray = Instantiate(SprayPrefab, hit.point + hit.normal * 0.05f, rotation);
+                Destroy(spray, 60f);
+            }
+            Sprayou = false;
+        }
+
         if (!IsCivillian)
         {
             if (!canFire)
@@ -535,32 +564,6 @@ public class playerscript : MonoBehaviour
                 _lastHP = HP;
             }
 
-            if (Pulou)
-            {
-                //transform.position = new Vector3(transform.position.x, transform.position.y + jumpStrenght, transform.position.z);RaycastHit hit;
-                if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.down), 1.2f) && _timerBetweenJumps < 0)
-                {
-                    RB.AddForce(new Vector3(0, jumpStrenght, 0));
-                    RB.AddForce(this.gameObject.transform.forward * SpeedBoost);
-                    //Pulou = false; //buffer(?) //ficou muito ruim
-                    _timerBetweenJumps = timeBetweenJumps;
-                }
-                Pulou = false;
-            }
-            _timerBetweenJumps -= Time.deltaTime;
-
-            if (Sprayou)
-            {
-                RaycastHit hit;
-                if (Physics.Raycast(PlayerCamera.transform.position, PlayerCamera.transform.forward, out hit, 5f, layerMask))
-                {
-                    Quaternion rotation = Quaternion.LookRotation(-hit.normal, PlayerCamera.transform.up);
-
-                    GameObject spray = Instantiate(SprayPrefab, hit.point + hit.normal * 0.05f, rotation);
-                    Destroy(spray, 60f);
-                }
-                Sprayou = false;
-            }
             switch (SelectedWeapon)
             {
                 case 0:
@@ -810,7 +813,7 @@ public class playerscript : MonoBehaviour
             //Debug.Log("acertei um gameobject");
             if (hit.collider.TryGetComponent<EnemyScript>(out EnemyScript enemy))
             {
-                if (enemy.TakeDamage(DMG, this.transform))
+                if (enemy.TakeDamage(DMG, this.transform)) //isnt finding a rigidbody
                 {
                     StartCoroutine(KillScreenEffect(KillEffect, MultiplierKillEffectSpeed, CorKillScreenEffect));
                 }
@@ -1103,7 +1106,15 @@ public class playerscript : MonoBehaviour
         lifeIsGoingDown = true;
         while (HP > 100)
         {
-            HP -= 1;
+            if(HP % 2 == 0)
+            {
+                OverHealText.text = "";
+            }
+            else
+            {
+                OverHealText.text = "OVERHEAL DETECTED! POWER IS LEAKING OUT!";
+            }
+                HP -= 1;
             yield return new WaitForSeconds(overHealTime);
         }
         lifeIsGoingDown = false;
@@ -1181,36 +1192,33 @@ public class playerscript : MonoBehaviour
         RB.linearVelocity = new Vector3(horizontalVelocity.x, velocity.y, horizontalVelocity.z);
     }
 
-    IEnumerator CameraRecover(float X) //pra camera fazer o recover, eu to salvando o valor original antes de mudar, e dai eu to fazendo a mesma função dnv so que sem o recover
-    {
-        float targetRoll = X;
-        float duration = 0.1f;
-        float timer = 0f;
+    //IEnumerator CameraRecover(float X) //pra camera fazer o recover, eu to salvando o valor original antes de mudar, e dai eu to fazendo a mesma função dnv so que sem o recover
+    //{
+    //    float targetRoll = X;
+    //    float duration = 0.1f;
+    //    float timer = 0f;
 
-        float startingRoll = cameraPitch;
-        CameraIsRecovering = true;
-        Vector2 lookInput = Vector2.zero;
-        if (SystemInfo.deviceType == DeviceType.Handheld)
-        {
-            lookInput = Look * Time.deltaTime + TouchLook;
-        }
-        else if (Mouse.current != null)
-        {
-            lookInput = Mouse.current.delta.ReadValue();
-        }
-        while (timer < duration)
-        {
-            timer += Time.deltaTime;
+    //    float startingRoll = cameraPitch;
+    //    Vector2 lookInput = Vector2.zero;
+    //    if (SystemInfo.deviceType == DeviceType.Handheld)
+    //    {
+    //        lookInput = Look * Time.deltaTime + TouchLook;
+    //    }
+    //    else if (Mouse.current != null)
+    //    {
+    //        lookInput = Mouse.current.delta.ReadValue();
+    //    }
+    //    while (timer < duration)
+    //    {
+    //        timer += Time.deltaTime;
 
-            cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / duration) - lookInput.y * GameManagerScript.instance.Sensitivity;
+    //        cameraPitch = Mathf.Lerp(startingRoll, targetRoll, timer / duration) - lookInput.y * GameManagerScript.instance.Sensitivity;
 
-            yield return null;
-        }
+    //        yield return null;
+    //    }
 
-        cameraPitch = targetRoll;
-
-        CameraIsRecovering = false;
-    }
+    //    cameraPitch = targetRoll;
+    //}
 
     IEnumerator Recoil(float X, float Duracao) //Mesma coisa dos outros mas diferente pra nao voltar
     {
@@ -1312,6 +1320,11 @@ public class playerscript : MonoBehaviour
         }
     }
 
+    public void TurnGameBackOn()
+    {
+        IsPaused = false;
+    }
+
     public void OnWeapon0(InputValue e)
     {
         SelectWeapon(0);
@@ -1356,6 +1369,12 @@ public class playerscript : MonoBehaviour
         {
             canFire = !canFire;
         }
+    }
+
+    public void TurnIntoTerrorist()
+    {
+        IsCivillian = false;
+        HUD.SetActive(true);
     }
 
     public void OnMove(InputValue e)
@@ -1453,6 +1472,18 @@ public class playerscript : MonoBehaviour
             }
         }
     }
+
+    public IEnumerator Escreve(string TEXTO, float CoolDownEntreLetras)
+    {
+        SubtitlesText.text = "";
+
+        for (int i = 0; i < TEXTO.Length; i++)
+        {
+            SubtitlesText.text += TEXTO[i];
+            yield return new WaitForSeconds(CoolDownEntreLetras);
+        }
+    }
+
     public void OnLantern(InputValue e)
     {
         if (e.isPressed)

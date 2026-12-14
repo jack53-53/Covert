@@ -65,6 +65,7 @@ public class MenuManager : MonoBehaviour
             }
             Musica.value = GMS.SoundMusicVolume;
             FX.value = GMS.SoundFxVolume;
+            Soundtrack.volume = GMS.SoundMusicVolume;
             Settings = false;
         }
         else if (Settings2)

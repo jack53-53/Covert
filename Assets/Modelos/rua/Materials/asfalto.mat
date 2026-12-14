@@ -27,7 +27,7 @@ Material:
     m_TexEnvs:
     - _BaseMap:
         m_Texture: {fileID: 2800000, guid: 11aae33511e93744c9770f34d584059d, type: 3}
-        m_Scale: {x: 126.21, y: 9.66}
+        m_Scale: {x: 207.53, y: 237.7}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
