@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Watching
+  m_Controller: {fileID: 9100000, guid: b5691cff67752dc44aa5d4c0e71ba584, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7020264735145779385, guid: 0e596312767c6e6449538548623d76c7, type: 3}
+    m_OverrideClip: {fileID: 3325722363141010794, guid: 0e596312767c6e6449538548623d76c7, type: 3}

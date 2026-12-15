@@ -1271,7 +1271,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 457100198245333433}
   m_Direction: 0
   m_MinValue: 0
-  m_MaxValue: 1
+  m_MaxValue: 0.3
   m_WholeNumbers: 0
   m_Value: 0
   m_OnValueChanged:
@@ -4628,7 +4628,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 7055791737920331778}
   m_Direction: 0
   m_MinValue: 0
-  m_MaxValue: 0.6
+  m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 0
   m_OnValueChanged:

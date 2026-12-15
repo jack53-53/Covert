@@ -19136,9 +19136,9 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1213774167}
   m_Direction: 0
   m_MinValue: 0
-  m_MaxValue: 0.6
+  m_MaxValue: 0.3
   m_WholeNumbers: 0
-  m_Value: 0.6
+  m_Value: 0.3
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
